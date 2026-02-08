@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "kadai2", "kadai2.vcxproj", "{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Develop|x64 = Develop|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Debug|x64.ActiveCfg = Debug|x64
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Debug|x64.Build.0 = Debug|x64
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Develop|x64.ActiveCfg = Develop|x64
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Develop|x64.Build.0 = Develop|x64
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Release|x64.ActiveCfg = Release|x64
+		{1C79B486-1309-40B0-B5CB-C32DCB9E02EA}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {27D17D70-7F05-4119-920E-78F8F3203AE1}
+	EndGlobalSection
+EndGlobal
